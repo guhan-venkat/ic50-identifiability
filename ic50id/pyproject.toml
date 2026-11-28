@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ic50id"
+version = "0.1.0"
+description = "Is the IC50 of a dose-response curve identified by its data? Profile-likelihood classification and a censoring-aware within-drug concordance index."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22"]
+
+[project.optional-dependencies]
+test = ["pytest", "pandas", "pyarrow"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
