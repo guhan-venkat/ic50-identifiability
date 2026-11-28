@@ -1,0 +1,9 @@
+{
+  "title": "IC50 identifiability in public cancer drug screens: code and re-scored GDSC2 benchmark",
+  "upload_type": "software",
+  "description": "Analysis code, the ic50id package and a re-scored GDSC2 table (240,324 curves) that marks which published IC50s are identified by their dose-response data. Across 1,726,445 curves from nine public screens, 54.0% are compatible with no IC50 existing; in GDSC2, rebuilt from raw wells, 77.6%. The public table carries only derived columns; GDSC's own values can be joined from a user's download with tools/join_gdsc.py.",
+  "creators": [{"name": "Venkat, Guhan", "affiliation": "Independent researcher"}],
+  "license": "MIT",
+  "keywords": ["drug response", "IC50", "identifiability", "profile likelihood", "pharmacogenomics", "GDSC", "benchmark"],
+  "access_right": "open"
+}
