@@ -1,5 +1,7 @@
 # IC50 identifiability in public cancer drug screens
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24638500.svg)](https://doi.org/10.5281/zenodo.24638500)
+
 Code and data for a curve-level analysis of whether the dose-response data in public cancer cell-line
 screens identify the IC50 values published for them.
 
@@ -133,7 +135,11 @@ their own licenses.
 
 ## Citation
 
-See `CITATION.cff`.
+Venkat G. IC50 identifiability in public cancer drug screens: code and re-scored GDSC2 benchmark,
+version 1.0.0. Zenodo; 2026. https://doi.org/10.5281/zenodo.24638501
+
+The DOI 10.5281/zenodo.24638500 refers to all versions and resolves to the latest. Citation metadata
+is also in `CITATION.cff`.
 
 ## Contact
 

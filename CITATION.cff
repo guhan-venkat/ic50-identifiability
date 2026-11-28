@@ -7,6 +7,7 @@ authors:
     given-names: Guhan
     affiliation: Independent researcher
 version: "1.0.0"
+doi: "10.5281/zenodo.24638500"
 date-released: "2026-11-28"
 license: MIT
 repository-code: "https://github.com/guhan-venkat/ic50-identifiability"
