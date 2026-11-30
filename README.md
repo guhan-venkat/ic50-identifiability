@@ -15,7 +15,7 @@ applied profile likelihood under a Hill model with a free lower plateau to 1,726
 public screens run by six laboratories. For 54.0% of the curves (31% to 74% by screen), the data are
 compatible with no IC50 existing. In GDSC2, rebuilt from 15,069,449 raw well measurements, the share
 is 77.6% of 240,324 curves. A curve that never crosses 50% viability cannot bound the IC50 even from
-below under this model, yet each of these curves has a finite published IC50.
+below under this model, yet GDSC2 publishes a finite IC50 for each of these curves.
 
 The published values for unidentified curves rank cell lines similarly to bounded response measures
 (Spearman 0.87 to 0.89), but they are not concentrations. Within a drug, on unidentified curves,
