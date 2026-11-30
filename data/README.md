@@ -6,16 +6,16 @@ file. The method and its validation are described in `docs/15` and `docs/14`, an
 by `tools/release_v2.py`.
 
 This version contains only the columns computed in this project. GDSC's own IC50 and AUC are omitted
-because the GDSC terms of use do not permit redistribution. `tools/join_gdsc.py` adds them as
+because the GDSC terms of use do not grant redistribution. `tools/join_gdsc.py` adds them as
 `gdsc_ic50_uM`, `gdsc_auc` and `auc_response = 1 - AUC` from a local copy of
 `GDSC2_fitted_dose_response_27Oct23.xlsx` (Cell Model Passports downloads).
 
 ## Background
 
-GDSC2 reports an IC50 for every curve. For 77.6% of curves, profile likelihood finds no IC50 that is
-compatible with the data, and the published value is supplied by the fitting model, which assumes
-that viability eventually reaches zero and shares a position effect across all drugs tested on a
-cell line. These values rank pairs similarly to bounded measures (Spearman 0.87 to 0.89), but they
+GDSC2 reports an IC50 for every curve. For 77.6% of curves, the data are compatible with no IC50
+existing (profile likelihood), and the published value is supplied by the fitting model, which
+assumes that viability eventually reaches zero and shares a position effect across all drugs tested
+on a cell line. These values rank pairs similarly to bounded measures (Spearman 0.87 to 0.89), but they
 are not concentrations, and part of their ranking comes from the cell line's response to other drugs.
 
 ## Columns

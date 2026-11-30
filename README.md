@@ -44,7 +44,7 @@ multilevel model sharing information across the drugs tested on a line.
 - On GDSC2 plate replicates, the profile-likelihood intervals are about 1.5 times narrower than
   plate-to-plate variation requires. Widening the noise model by that factor raises the unidentified
   share to 80.0%.
-- Predictions were registered before each analysis (`docs/01`, `docs/13`). Outcomes, including
+- Predictions were written down before each analysis (`docs/01`, `docs/13`). Outcomes, including
   failed predictions and claims later withdrawn, are reported in `docs/09` (section 4), `docs/14`
   and `docs/15`.
 
@@ -65,7 +65,7 @@ tools/     analysis scripts, RUNBOOK.md (run order and data sources) and verific
 release 8.5. The column `ic50_is_concentration` is True only when the curve identifies an IC50 (22.4%
 of rows). The column definitions and usage notes are in [`data/README.md`](data/README.md).
 
-GDSC's published IC50 and AUC are not included, because the GDSC terms of use do not permit
+GDSC's published IC50 and AUC are not included, because the GDSC terms of use do not grant
 redistribution. `tools/join_gdsc.py` adds them from a local copy of the GDSC2 fitted dose-response
 file:
 
@@ -117,29 +117,34 @@ uv run --with pandas --with numpy --with pyarrow --with scipy --with scikit-lear
 ## Related work
 
 The extrapolation and capping conventions were described by Pozdeyev et al. (Oncotarget 2016), the
-uncertainty of IC50s beyond the highest tested dose by Wang et al. (eLife 2020), the role of
-insensitive cell lines in disagreement between screens by Bouhaddou et al. (Nature 2016), general
-drug sensitivity as a confounder by Geeleher et al. (Genome Biology 2016), and the dominance of drug
-identity in model evaluation by Ovchinnikova et al. (2024), Branson et al. (2025), Codicè et al.
-(2025) and Bernett et al. (2026). This work adds a curve-level classification across nine screens, a
-calibration of that classification, an account of where the ordinal information in extrapolated
-values comes from, and measurements of the effect on each downstream use.
+uncertainty of IC50s beyond the highest tested dose by Wang et al. (eLife 2020), the weak practical
+identifiability of the IC50 in simulated treatment data by Kuehle Genannt Botmann and Dobrovolny
+(Frontiers in Applied Mathematics and Statistics 2025), unsupported potency estimates from
+incomplete curves by Labelle et al. (Bioinformatics Advances 2026), the role of insensitive cell
+lines in disagreement between screens by Bouhaddou et al. (Nature 2016), general drug sensitivity as
+a confounder by Geeleher et al. (Genome Biology 2016), separate models for drugs of broad and of
+targeted effect by Ploenzke and Irizarry (Biostatistics 2023), and the dominance of drug identity in
+model evaluation by Ovchinnikova et al. (2024), Branson et al. (2025), Codicè et al. (2025), Bernett
+et al. (2026), Herbert et al. (2026) and Heo (2026). This work adds a curve-level classification
+across nine screens, a calibration of that classification, an account of where the ordinal
+information in extrapolated values comes from, and measurements of the effect on each downstream
+use.
 
 ## License
 
 Code in `tools/` and `ic50id/` is released under the MIT License (see `LICENSE`). The derived data in
 `data/`, the documents in `docs/` and the figures are released under CC BY 4.0. Source data remain
-under their providers' terms: GDSC and Cell Model Passports under the Sanger data use policy (cite
+under their providers' terms: GDSC and Cell Model Passports under the Sanger data usage policy (cite
 Yang et al. 2013 and Iorio et al. 2016 when using GDSC values), and the PharmacoDB screens under
 their own licenses.
 
 ## Citation
 
 Venkat G. IC50 identifiability in public cancer drug screens: code and re-scored GDSC2 benchmark,
-version 1.0.0. Zenodo; 2026. https://doi.org/10.5281/zenodo.24638501
+version 1.0.1. Zenodo; 2026. https://doi.org/10.5281/zenodo.24638500
 
-The DOI 10.5281/zenodo.24638500 refers to all versions and resolves to the latest. Citation metadata
-is also in `CITATION.cff`.
+This DOI refers to all versions and resolves to the latest. Citation metadata is also in
+`CITATION.cff`.
 
 ## Contact
 
