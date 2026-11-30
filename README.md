@@ -12,8 +12,8 @@ Guhan Venkat. Manuscript in preparation.
 Cell-line drug screens summarize each dose-response curve by an IC50, and these values are widely
 used for pharmacogenomic biomarker discovery and as training targets for drug-response models. I
 applied profile likelihood under a Hill model with a free lower plateau to 1,726,445 curves from nine
-public screens run by six laboratories. For 54.0% of the curves (31% to 74% by screen), the data are
-compatible with no IC50 existing. In GDSC2, rebuilt from 15,069,449 raw well measurements, the share
+public screens run by six laboratories. For 54.0% of the curves (31% to 74% by screen, and 37% to 73%
+for the same 22 drugs), the data are compatible with no IC50 existing. In GDSC2, rebuilt from 15,069,449 raw well measurements, the share
 is 77.6% of 240,324 curves. A curve that never crosses 50% viability cannot bound the IC50 even from
 below under this model, yet GDSC2 publishes a finite IC50 for each of these curves.
 
