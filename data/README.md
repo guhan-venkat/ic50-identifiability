@@ -47,9 +47,11 @@ association strengthens.
 Analyses in concentration units, such as exposure comparisons, therapeutic indices or resistance
 calls, should use only rows with `ic50_is_concentration == True` and report the interval.
 
-Comparisons across screens. Pairs in which both screens identify the IC50 replicate best (GDSC1
-against GDSC2, r = 0.885, compared with 0.605 when neither does). No bounded measure transports
-across laboratories clearly better than AUC. Report `max_conc_uM` alongside any AUC.
+Comparisons across screens. Within a drug, published IC50s agree better between GDSC1 and GDSC2 when
+the curve identifies the IC50 in GDSC2 and the IC50 lies inside the tested range in GDSC1 (median
+Spearman 0.388) than when neither holds (0.265; `docs/14`, E2). Correlations pooled across drugs are
+much higher and mostly reflect drug identity. No bounded measure transports across laboratories
+clearly better than AUC. Report `max_conc_uM` alongside any AUC.
 
 Statistical tests. When a response is capped or floored, use rank tests: a capped IC50 gives a
 t-test false-positive rate of 18.4% on CCLE data. Curves without an IC50 should not be dropped.
