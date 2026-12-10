@@ -141,7 +141,7 @@ their own licenses.
 ## Citation
 
 Venkat G. IC50 identifiability in public cancer drug screens: code and re-scored GDSC2 benchmark,
-version 1.0.1. Zenodo; 2026. https://doi.org/10.5281/zenodo.24638500
+version 1.0.2. Zenodo; 2026. https://doi.org/10.5281/zenodo.24638500
 
 This DOI refers to all versions and resolves to the latest. Citation metadata is also in
 `CITATION.cff`.
